@@ -18,6 +18,7 @@ jobs:
     # GitHub rejects the whole run if a called job asks for more than this, even the fallow jobs that skip here.
     permissions:
       contents: read
+      pull-requests: read
       security-events: write
 
   deploy:

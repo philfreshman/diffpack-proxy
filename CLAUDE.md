@@ -99,6 +99,7 @@ APIs.
   line, and a brief body explaining why. Write each body paragraph as one line. CI fails a pull
   request with a commit that does not follow the format, since the release reads its version and
   notes from them.
-- Add no AI attribution to commits or pull requests.
+- Add no AI attribution to commits or pull requests. The `commit-msg` hook and the
+  `conventional commits` CI job reject it, and branches named `claude/…` too (`scripts/check-attribution.sh`).
 - Never commit Cloudflare account IDs, tokens or other secrets. Local secrets go in `.dev.vars`,
   which git ignores.
