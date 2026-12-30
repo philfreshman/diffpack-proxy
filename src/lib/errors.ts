@@ -11,7 +11,7 @@ const STATUS_BY_CODE = {
 	quota_exhausted: 503,
 } as const satisfies Record<string, number>;
 
-export type ProxyErrorCode = keyof typeof STATUS_BY_CODE;
+type ProxyErrorCode = keyof typeof STATUS_BY_CODE;
 
 type ErrorDetails = Record<string, string | number>;
 
